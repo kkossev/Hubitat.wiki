@@ -1,7 +1,23 @@
 
-### [Installation](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Installation)
-### [Link to the second page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Installation)
+* ### [Installation](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Installation)
+
+* ### [Commands and States](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States)
+
+* ### [Hubs and devices compatibility matrix](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-hubs-and-devices-compatibility-matrix)
+  * ### [Tuya (Zemismart M1)](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Tuya-(Zemismart-M1))
+  * ### [Aqara](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Aqara)
+  * ### [Philips Hue](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Philips-Hue)
+  * ### [Switchbot Hub2](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Switchbot-Hub2)
+  * ### [Other Matter Bridges](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-other-Matter-Bridges)
+
+* ### [Known issues](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-known-issues)
+
+
 
 --------
 
 #### [Revisions history](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-revisions-history)
+#### [TODO list](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-TODO-list)
+--------
+
+([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
