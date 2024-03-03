@@ -1,4 +1,4 @@
-([back to the main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-main-page))
+([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
 
 # Matter Advanced Bridge - Installation
 
@@ -72,4 +72,4 @@ Depending on the number of bridged devices, the discovery process may take up to
 
 
 -------------
-([back to the main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-main-page))
+([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
