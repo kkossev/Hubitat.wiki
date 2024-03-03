@@ -3,6 +3,8 @@
 
 * ### [Commands and States](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States)
 
+* ### [Preferences](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Preferences)
+
 * ### [Hubs and devices compatibility matrix](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-hubs-and-devices-compatibility-matrix)
   * ### [Tuya (Zemismart M1)](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Tuya-(Zemismart-M1))
   * ### [Aqara](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Aqara)
@@ -10,8 +12,11 @@
   * ### [Switchbot Hub2](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Switchbot-Hub2)
   * ### [Other Matter Bridges](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-other-Matter-Bridges)
 
+* ### [Troubleshooting](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting)
+
 * ### [Known issues](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-known-issues)
 
+* ### [Links](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-links)
 
 
 --------
