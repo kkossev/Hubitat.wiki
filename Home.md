@@ -7,7 +7,7 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
 ### **!NEW! - Matter drivers** : 
 
-* [Work-In-Progress] -[Matter Advanced Bridge](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-main-page) - to be released for BETA-testing on mid-March 2024
+* [Work-In-Progress] -[Matter Advanced Bridge](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge) - to be released for BETA-testing on mid-March 2024
 
 * [Matter Advanced Contact Sensor](https://github.com/kkossev/Hubitat/tree/development/Drivers/Matter%20Advanced%20Contact%20Sensor)
 
