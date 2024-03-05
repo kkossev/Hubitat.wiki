@@ -11,7 +11,7 @@
   * ### [Philips Hue](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Philips-Hue)
   * ### [Switchbot Hub2](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Switchbot-Hub2)
   * ### [Other Matter Bridges](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-other-Matter-Bridges)
-  * ### 
+  * ### [use with Matter devices](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-use-with-Matter-devices)
 
 * ### [Troubleshooting](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting)
 
