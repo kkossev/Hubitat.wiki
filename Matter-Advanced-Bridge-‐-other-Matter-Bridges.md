@@ -9,6 +9,7 @@ As of March 2024, the following brands (other than [Tuya](https://github.com/kko
 * [Ubisys Gateway G1](https://smarthome-store.de/gateway-g1.html)
 * [Schneider Electric Wiser-Gateway](https://matter-smarthome.de/en/development/what-ifa-2022-taught-us-about-matter/)
 * [Bosh](https://www.digitalzimmer.de/artikel/news/bosch-smart-home-neuer-controller-auch-fuer-matter/)
+* [Third-Reality](https://www.3reality.com/matter-solution) - Third reality matter bridge MZ1
 
 
 --------------------
