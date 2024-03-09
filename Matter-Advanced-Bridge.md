@@ -5,6 +5,8 @@
 
 * ### [Preferences](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Preferences)
 
+* ### [Device Types supported](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Device-Types-support)
+
 * ### [Hubs and devices compatibility matrix](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-hubs-and-devices-compatibility-matrix)
   * ### [Tuya (Zemismart M1)](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Tuya-(Zemismart-M1))
   * ### [Aqara](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Aqara)
@@ -19,7 +21,7 @@
 
 * ### [Links](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-links)
 
-* ### [use with Matter devices](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-use-with-Matter-devices)
+
 --------
 
 #### [Revisions history](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-revisions-history)
