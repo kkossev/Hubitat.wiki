@@ -125,7 +125,16 @@
   * WindowCovering refresh() bug patch; 
   * commented out the WindowCovering ping() command (capability 'Health Check' - not supported yet); 
   * enabled Battery / PowerSource cluster (0x002F) processing!
-
+* ver. 0.4.6  2024-03-04 kkossev  - (dev.branch) 
+  * WindowCovering unit fix; hopefully also WindowCovering close() fix; 
+  * added and verified the importUrl for all libraries and component drivers;
+* ver. 0.5.0  2024-03-09 kkossev  - (dev.branch) 
+  * WindowCovering driver refactoring; 
+  * WindowCovering: added battery attributes; 
+  * WindowCovering: added a bunch of new options; 
+  * Minimize State Variables by default is true;
+  * Documented the WindowCovering settings - https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Window-Covering
+ 
 
 -----------
 
