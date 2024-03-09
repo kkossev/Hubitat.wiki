@@ -16,8 +16,8 @@ WindowCovering devices exposed via Matter Bridges will be assigned the custom 'M
 * **Maximum travel time** - default is 15 seconds. Used as a timeout to determine the final open/closed/partially closed position of the motor in the cases when the device does not report the final position. The timer is started on every open, close, setPosition commands sent from Hubitat. The timer is stopped when currentPosition, targetPosition or operationalStatus is received from the Matter bridge. In a case when the timer expires, the driver will update the windowShade attribute to 'closed', 'open' or 'partially open' depending on the last known value of the position attribute.
 * **Position delta** - default is 5%. The window covering will be considered as fully open or fully closed if the current position is less or equal than this delta value.
 * **Substitute Open/Close w/ setPosition** - default is disabled. This is a patch for these devices, which will not work properly (or will not report the current position properly) when the standard open() or close() commands are sent from this driver. 
-* **Reverse Position Reports** - default is disabled.
-* **Reverse Target and Current Position** - default is disabled.
+* **Reverse Position Reports** - default is disabled. Enable it for Zemismart blinds.
+* **Reverse Target and Current Position** - default is disabled. Enable it for Zemismart blinds.
 
 ---------------
 
@@ -25,7 +25,11 @@ WindowCovering devices exposed via Matter Bridges will be assigned the custom 'M
 
 
 ##### TS0601 _TZE200_68nvbio9 ZM85EL-1Z Smart Blind Bean Chain Motor
-Preferences: Substitute Open/Close w/ setPosition: true; Reverse Position Reports: true; Reverse Target and Current Position: true
+Preferences: Substitute Open/Close w/ setPosition: **true**; Reverse Position Reports: **true**; Reverse Target and Current Position: **true**
+
+##### TS0601 _TZE200_cf1sl3tj  ZM85EL-2Z Curtain Driver Roman Rod-I Type-Curtains Track
+Preferences: Substitute Open/Close w/ setPosition: **true**; Reverse Position Reports: **true**; Reverse Target and Current Position: **true**
+
 | Command                 | received data                |  result               |
 |:------------------------|:----------------------------:|----------------------:|
 | SmartLife - Open        |                              | OK                    |
