@@ -8,7 +8,7 @@ Matter Advanced Bridge driver supports the following device types
 * Temperature sensors
 * Humidity sensors
 * Motion (occupancy) sensors
-* Window Shade / Curtain motors
+* [Window Covering devices](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Window-Covering)
 * Locks (status only!)
 * Battery reportings
 
