@@ -3,8 +3,10 @@ _last updated 03/03/2024_
 
 ## Known Matter Advanced Bridge driver issues
 
-* Performance may not be the optimal, because of the huge state variables. Optimizating the speed/performance will be a second stage of the project, after the BETA release.
-* TODO
+* Performance may not be optimal because of the huge state variables. Optimizing the speed/performance will be the project's second stage after the BETA release.
+* As the bridged devices are created in Hubitat as child devices, these can not be shared via Hubitat Mesh and can not be used in the HE Swap app.
+* Locks can not be controlled.
+* Button events are not received.
 -----------------------------
 
 ## Known Hubitat Matter platform limitations and issues : 
