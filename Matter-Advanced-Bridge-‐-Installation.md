@@ -8,6 +8,7 @@ The 'Matter Advanced Bridge' custom driver is now available for alpha testing.
 The recommended installation method is via HPM - search for Matter : 
 
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/904e634a-3433-4182-a73a-bb2e38737f0a)
+Please use HPM version 1.9.2 or newer!
 
 
 The driver can also be installed manually from GitHub as a Bundle Zip-ed package : 
@@ -72,4 +73,5 @@ Depending on the number of bridged devices, the discovery process may take up to
 
 
 -------------
+[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States)
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
