@@ -28,4 +28,6 @@
 #### [TODO list](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-TODO-list)
 --------
 
-([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
+[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Commands-and-States) 
+
+[back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge)
