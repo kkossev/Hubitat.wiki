@@ -13,4 +13,6 @@ As of March 2024, the following brands (other than [Tuya](https://github.com/kko
 
 
 --------------------
+[[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-use-with-Matter-devices)]
+
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
