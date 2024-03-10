@@ -8,5 +8,8 @@ This is possible because of the very similar way that a bridged Zigbee device is
 
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/4288defc-1e4d-46d6-bf0c-dde3a159eec8)
 
+--------------
+
+[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting
 
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
