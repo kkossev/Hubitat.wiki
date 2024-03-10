@@ -10,6 +10,6 @@ This is possible because of the very similar way that a bridged Zigbee device is
 
 --------------
 
-[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting
+[next page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Troubleshooting)
 
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
