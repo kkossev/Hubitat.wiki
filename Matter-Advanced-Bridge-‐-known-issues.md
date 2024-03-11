@@ -1,5 +1,5 @@
 
-_last updated 03/03/2024_
+_last updated 03/11/2024_
 
 ## Known Matter Advanced Bridge driver issues
 
@@ -7,6 +7,7 @@ _last updated 03/03/2024_
 * As the bridged devices are created in Hubitat as child devices, these can not be shared via Hubitat Mesh and can not be used in the HE Swap app.
 * Locks can not be controlled.
 * Button events are not received.
+* No composite devices (a temperature and humidity sensor will create 3 different child devices - T, H, and battery device).
 -----------------------------
 
 ## Known Hubitat Matter platform limitations and issues : 
