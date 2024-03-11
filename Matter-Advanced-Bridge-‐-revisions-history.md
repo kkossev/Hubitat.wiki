@@ -134,7 +134,13 @@
   * WindowCovering: added a bunch of new options; 
   * Minimize State Variables by default is true;
   * Documented the WindowCovering settings - https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge-%E2%80%90-Window-Covering
- 
+* ver. 0.5.1  2024-03-10 
+  * Help/Documentation button in the driver linked to GitHub Wiki page and HE Community thread;
+* ver. 0.5.2  2024-03-11  (dev.branch) : 
+  * fixed an exception in the Window Shade driver; 
+  * added parseTest(map as string) _DEBUg command in the 'Matter Generic Component Window Shade' driver; 
+  * battery attributes name changes;
+  * removed the _DiscoverAll options;
 
 -----------
 
