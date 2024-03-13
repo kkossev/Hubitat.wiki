@@ -1,41 +1,40 @@
 ([back to Matter Advanced Bridge main page](https://github.com/kkossev/Hubitat/wiki/Matter-Advanced-Bridge))
 
 # Matter Advanced Bridge - Installation
+_(last updated 2024-03-13)_
+
+The 'Matter Advanced Bridge' custom driver for Hubitat Elevation platform is now released.
+
+The recommended installation method is via HPM - search for 'Matter Advanced Bridge' : 
+![image](https://github.com/kkossev/Hubitat/assets/6189950/3e61c6c0-b844-4162-ab36-fb139e4447f7)
 
 
-The 'Matter Advanced Bridge' custom driver is now available for alpha testing.
-
-The recommended installation method is via HPM - search for Matter : 
-
-![image](https://github.com/kkossev/Hubitat/assets/6189950/904e634a-3433-4182-a73a-bb2e38737f0a)
-Please use HPM version 1.9.2 or newer!
+**Please use HPM version 1.9.2 or newer!**
 
 
 The driver can also be installed manually from GitHub as a Bundle Zip-ed package : 
 
-https://github.com/kkossev/Hubitat/raw/development/Drivers/Matter%20Advanced%20Bridge/MatterAdvancedBridge.zip 
+https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/raw/main/MatterAdvancedBridge.zip 
 
 
 **Save the ZIP file on your PC** and then use the HE Bindles -> Import function : 
 
-[details="Import Zip file"]
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/7de68b48-6f01-431f-9706-75eea13ff8f6)
-[/details]
 
 ---------------- 
 
-The plans are to make this driver available for public testing in mid-March 2024.
 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/0ed66df9-8b4d-47a1-979c-88f0bbee02bd)
+![image](https://github.com/kkossev/Hubitat/assets/6189950/a84a84bc-5e9b-4507-a8bd-768c57ad99de)
 
+-------------------
 
-These are the manual steps that must be followed :
+These are the manual steps that must be followed when bridging a Tuya Matter hub :
 
 **Installation steps**: 
 
-1. Add the Zemismart M1 hub to your Smart Life account.
-2. Add at least one Tuya Zigbee device via the Zemismart hub
-3. Pair the Zemismart M1 hub to Hubitat C-8 as a standard Matter device.
+1. Add the Tuya (Zemismart M1) hub to your Smart Life account.
+2. Add at least one Tuya Zigbee device via the hub.
+3. Pair the Tuya Matter bridge hub to Hubitat C-8 as a standard Matter device.
 4. The default 'Device' driver should be assigned automatically. 
 If you click on the "Get Info" button of the 'Device' driver, you should see at least one fingerprint shown in HE live logs : 
 [details="Device driver Fingerprints"]
@@ -45,15 +44,13 @@ If you click on the "Get Info" button of the 'Device' driver, you should see at 
 5. Manually change the driver to 'Matter Advanced Bridge'
 6. Click on the 'Save Preferences' button.
 
-[details="Save Preferences"]
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/98befa83-d144-46bd-bb49-484511fff337)
-[/details]
+
 
 7. Click on the 'Initialize' button, then hit F5 to refresh the web page - it should look like this : 
 
-[details="Initialize"]
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/95a11bb7-fa24-4523-b194-32d0f4f2aa59)
-[/details]
+
 
 8. Discovery
 
