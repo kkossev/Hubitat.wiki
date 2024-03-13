@@ -37,25 +37,26 @@ These are the manual steps that must be followed when bridging a Tuya Matter hub
 3. Pair the Tuya Matter bridge hub to Hubitat C-8 as a standard Matter device.
 4. The default 'Device' driver should be assigned automatically. 
 If you click on the "Get Info" button of the 'Device' driver, you should see at least one fingerprint shown in HE live logs : 
-[details="Device driver Fingerprints"]
+
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/1709c9bd-aa6f-48f0-977a-47af39d87110)
-[/details]
+
 
 5. Manually change the driver to 'Matter Advanced Bridge'
 6. Click on the 'Save Preferences' button.
 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/98befa83-d144-46bd-bb49-484511fff337)
+![image](https://github.com/kkossev/Hubitat/assets/6189950/62799e26-ba33-4f35-b4b9-74ba14daa7ae)
 
 
 7. Click on the 'Initialize' button, then hit F5 to refresh the web page - it should look like this : 
 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/95a11bb7-fa24-4523-b194-32d0f4f2aa59)
+![image](https://github.com/kkossev/Hubitat/assets/6189950/c8474bc3-3513-4d6e-bed9-fcb9f21535fb)
 
 
 8. Discovery
 
-Discovering the Matter Bridge capabilities and all the bridged devices' capabilities are automated.  All you need to do is click on the "Discover All" button and wait for the discovery process to finish : 
-![image](https://github.com/kkossev/Hubitat/assets/6189950/fe4c32b7-c628-415f-9d29-efe7eef86da4)
+Discovering the Matter Bridge capabilities and all the bridged devices' capabilities are automated.  All you need to do is click on the "_Discover All" button and wait for the discovery process to finish : 
+
+![image](https://github.com/kkossev/Hubitat/assets/6189950/78135027-7dd7-4c79-b810-a5040a15caf2)
 
 
 The final result of all these steps should be a State Variable named 'Subscriptions' filled in (first press the 'F5' key to refresh the browser) : 
