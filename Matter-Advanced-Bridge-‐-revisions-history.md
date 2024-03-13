@@ -141,6 +141,9 @@
   * added parseTest(map as string) _DEBUg command in the 'Matter Generic Component Window Shade' driver; 
   * battery attributes name changes;
   * removed the _DiscoverAll options;
+* ver. 0.5.4  2024-03-12 kkossev  - (dev.branch) TODO list cleanup
+* ver. 0.6.0  2024-03013 kkossev - moved to Github new repository https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/tree/main 
+
 
 -----------
 
