@@ -1,4 +1,4 @@
-*last updated 2024/02/25*
+*last updated 2024/03/13*
 
 |Matter Clusters| Matter Device Type <br>ID                    |Tuya|Aqara|Philips Hue|Switch Bot|HE Child Device Driver | Remarks |
 |:----------:|:--------------------:|:-----:|:-----:|:-----:|:-----:|:--------------:|:--------------:|
@@ -19,7 +19,7 @@
 |    --        | 7.     <b>Sensor Device Types</b>             |       |       |       |     |      --         |                          |
 |    45        | 7.1.   Contact Sensor <br>(ID: 0x0015)        |  Yes  |  Yes  |   ?   |  ?  |'Generic Component Contact Sensor'| Confirm Aqara Contact sensors are working!|
 |    45        | n/a  Water Leak Sensors<br>(ID:n/a)           |  Yes  |  No   |   ?   |  ?  |'Generic Component Contact Sensor'| as a Contact Sensor! | 
-|   0400       | 7.2    Light Sensor <br>(ID: 0x0106)          |  Yes   |  TODO |   ?   |  ?  | TODO              |Confirm Light sensors are working or not? |
+|   0400       | 7.2    Light Sensor <br>(ID: 0x0106)          |  Yes  | Yes   |   ?   |  ?  | Generic Component Omni Sensor'|Aqara T1 Light Sensor |
 |   0406       | 7.3    Occupancy Sensor <br>(ID: 0x0107)      |  Yes  |  Yes  |   ?   |  ?  |'Matter Generic Component Motion Sensor'|     |
 |   0402       | 7.4    Temperature Sensor <br>(ID: 0x0302)    |  Yes  |  Yes  |  Yes  | Yes |'Generic Component Omni Sensor'|      |
 |   0403       | 7.5      Pressure Sensor<br>(ID: 0x0305 )     |  No |  No |   ?   |  ?  |               |                  |
