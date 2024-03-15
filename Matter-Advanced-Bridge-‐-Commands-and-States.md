@@ -35,16 +35,16 @@ After discovering the bridged devices, the Advanced Matter Bridge device web pag
 
 ### Current States
 
-* **Status**: clear
-* **deviceCount**: 14
-* **endpointsCount**: 16
-* **healthStatus**: online
-* **initializeCtr**: 3
+* **Status**: clear - shows important information messages. The messages will stay for 60 seconds and then will become 'clear.'
+* **deviceCount**: 14 - count the number of the created child devices. This number is usually less than the endpointsCount attribute because not all types of bridged devices are supported by this driver.
+* **endpointsCount**: 16 - this is the number of devices exposed from the Matter Bridge. Note that one physical device can be presented by one or more endpoints, respectively, one or more child devices.
+* **healthStatus**: online - if a ping() command sent to the bridge fails 3 consecutive times, the bridge will be considered as offline. The default pinging time is every 15 minutes.
+* **initializeCtr**: 3 - counts how many times the initialize() function was called since the last statistics reset. A high initializeCtr number is an indication of a problem. 
 * **nodeLabel**: Zemismart M1
 * **productName**: Zemismart M1 Hub
-* **reachable**: 01
-* **rebootCount**: 14
-* **rtt**: 173
+* **reachable**: 01 - availability status returned by the hub. '01' means the hub is reachable, '00' indicates a problem.
+* **rebootCount**: 14 - how many times the Matter hub has been rebooted.
+* **rtt**: 173 - the last round-trip time measurement (in milliseconds)
 * **softwareVersionString**: 2.0.0
 * **totalOperationalHours**: 8
 * **upTime**: 29930
