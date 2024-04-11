@@ -55,6 +55,8 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
 * [Tuya Zigbee Smoke Detector](https://raw.githubusercontent.com/kkossev/Hubitat/main/Drivers/Tuya_Zigbee_Smoke_Detector/Tuya_Zigbee_Smoke_Detector.groovy) - https://community.hubitat.com/t/release-tuya-zigbee-smoke-detector/104159
 
+* [Tuya Zigbee Control Screen Panel](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-Control-Screen-Panel)
+
 * [Tuya Zigbee Dimmer](https://raw.githubusercontent.com/kkossev/Hubitat/main/Drivers/Tuya%20Zigbee%20Dimmer/Tuya%20Zigbee%20Dimmer.groovy)
 
 * [Tuya Zigbee Fingerbot](https://raw.githubusercontent.com/kkossev/Hubitat/main/Drivers/Tuya%20Zigbee%20Fingerbot/Tuya%20Zigbee%20Fingerbot.groovy) - https://community.hubitat.com/t/release-tuya-zigbee-fingerbot/118719
