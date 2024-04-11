@@ -18,7 +18,7 @@ There are five different configurations, the second is very interesting, it has 
 * endpointId: 01
 * application: 40
 * inClusters: 0004,0005,EF00,0000
-* manufacturer: _TZE200_vm1gyrso
+* manufacturer: _TZE200_mua6ucdj
 * model: TS0601
 * outClusters: 0019,000A
 * softwareBuild:
