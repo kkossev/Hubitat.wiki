@@ -7,7 +7,7 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
 ### **!NEW! - Matter drivers** : 
 
-* [Matter Advanced Bridge](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home) - to be released for BETA-testing on mid-March 2024
+* [Matter Advanced Bridge](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home) 
 
 * [Matter Advanced Contact Sensor](https://github.com/kkossev/Hubitat/tree/development/Drivers/Matter%20Advanced%20Contact%20Sensor)
 
@@ -76,3 +76,9 @@ There are also some other device drivers initially written by other fellow Hubit
 * [ZemiSmart Zigbee Blind (Amos Yuen)](https://github.com/amosyuen/hubitat-zemismart-zigbee/blob/main/Zemismart%20Zigbee%20Blind.groovy) - nearly 30 different models of Zemismart blinds, shades and motors.
 
 * [Moes ZigBee Wall Switch 1/2/3-Gang (Martin Kura)](https://github.com/martinkura-svk/Hubitat/blob/main/Moes%20ZigBee%20Wall%20Switch) - Tuya TS0601 model wall switches. Configurable Powe-on behavior and backlight mode.
+
+------------------
+
+### How To's
+
+* [How To Delete Duplicated Drivers](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Delete-Duplicated-Drivers)
