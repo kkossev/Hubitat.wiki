@@ -27,10 +27,13 @@ The currently supported mmWave sensors list is available in the [second post](ht
   * In a case you want to start fresh:
    1. Select 'LOAD ALL DEFAULTS' from the Configure command drop-down menu.
    2. Click on the 'Configure' button
+
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/6b49398d-1420-439a-aa96-8246679dda23)
 
 If the device is supported, it will be recognized automatically. This can be verified by checking the 'device profile' (after refreshing the web page!)
+
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/d93463cb-28f3-4d32-8603-c3f4d8f06bef)
+
 If the device profile is shown as 'UNKNOWN' - the fingerprint of your mmWave sensor is currently not in the driver.
 Please check the Troubleshooting section below for hints on how to proceed.
 
@@ -39,8 +42,30 @@ The 'Current States' in the device web page will show different attributes, depe
 
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/c53ab911-f2b5-43be-be20-38a6f16c7d39)
 
+These are the common attributes that are used with all types of devices:
+
+**Status** - an informative text message that will stay for 60 seconds on the HE device web page and then will be reset to 'clear'
+
+**healthStatus** - online / offline
+
+**illuminance** - the illuminance in lux (if supported by the device)
+
+**motion** - the motion state (wrongly advertised as a 'presence') reported by the mmWave sensor
+
+**distance** - if enabled, the distance to the moving object, as reported by the sensor. 
+Caution: if the distance is not used in any automation rules in HE (RM5, WebCoRE..) it is advised to keep the distance reporting switched off (this is the default setting)
+
+**rtt** - the Round-Trip Time measured when the ping() button is clicked. If there is no communication to the device, this attribute will show 'timeout'
 
 * ### Commands
+
+The following commands are available for the HE device web page : 
+
+![image](https://github.com/kkossev/Hubitat/assets/6189950/d999115c-5d0a-4fbc-9dcd-a96b1d897e05)
+
+**Configure **: It is normally not necessary to configure anything if the driver successfully recognizes the device automatically.
+
+
 
 * ### State Variables
 
