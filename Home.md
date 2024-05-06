@@ -5,7 +5,22 @@ Find me on the Hubitat Community: https://community.hubitat.com/u/kkossev/summar
 
 My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
-### **!NEW! - Matter drivers** : 
+--------------------
+
+### NEWS : 
+
+* 2024-05-06 : The new [Tuya Zigbee mmWave Sensor](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-mmWave-Sensor) driver is now available for installation via HPM. 
+* 2024-05-06 : The old [Tuya Multi Sensor 4 In 1](https://github.com/kkossev/Hubitat/wiki/Tuya-Multi-Sensor-4-In-1) will remain to support only the PIR motion sensors.
+* 2024-05-03 : The popular [Zemismart ZigBee Wall Switch Multi‐Gang](https://github.com/kkossev/Hubitat/wiki/Zemismart-ZigBee-Wall-Switch-Multi%E2%80%90Gang) is now available for installation via HPM.
+* 2024-05-01 : TS0049 irrigation valve are added to [Tuya Zigbee Valve](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-Valve) driver.
+* 2024-04-11 : New [Tuya Zigbee Control Screen Panel](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-Control-Screen-Panel) driver.
+* 2024-04-06 : New [ZigUSB](https://github.com/kkossev/Hubitat/wiki/ZigUSB) driver.
+* 2024-04-01 : Added 'Schneider Electric WDE002924'to [Zigbee Button Dimmer](https://github.com/kkossev/Hubitat/wiki/Zigbee-Button-Dimmer) driver.
+* 2024-03-16 : Released [Matter Advanced Bridge](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki) package for Hubitat Elevation hub,
+
+## Matter drivers : 
+
+-----------------
 
 * [Matter Advanced Bridge](https://github.com/kkossev/Hubitat---Matter-Advanced-Bridge/wiki/Matter-Advanced-Bridge-%E2%80%90-Home) 
 
@@ -16,7 +31,7 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 * [Matter Advanced RGBW Light](https://github.com/kkossev/Hubitat/tree/development/Drivers/Matter%20Advanced%20RGBW%20Light)
 
 
-### Zigbee drivers
+## Zigbee drivers
 
 * [Aqara Cube T1 Pro](https://github.com/kkossev/Hubitat/tree/development/Drivers/Aqara%20Cube%20T1%20Pro)
 
