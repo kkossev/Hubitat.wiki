@@ -63,7 +63,7 @@ The following commands are available for the HE device web page :
 
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/d999115c-5d0a-4fbc-9dcd-a96b1d897e05)
 
-**Configure **: It is normally not necessary to configure anything if the driver successfully recognizes the device automatically.
+**Configure**: It is normally not necessary to configure anything if the driver successfully recognizes the device automatically.
 
 
 
