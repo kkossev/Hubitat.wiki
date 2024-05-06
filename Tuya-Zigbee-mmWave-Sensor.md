@@ -12,11 +12,15 @@ Please use the community [Hubitat Package Manager](https://community.hubitat.com
 If you have already installed this driver manually, do a 'MatchUp' in HPM.
 In case of problems, see [this link](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Delete-Duplicated-Drivers).
 
-### Driver structure
+* ### Driver structure
+To easily handle a dozen different Tuya mmWave sensors, all devices are described as static data structures called 'Device Profile.'
+When a detailed documentation [(WIP)](https://github.com/kkossev/Hubitat/wiki/DeviceProfilesV3) is available sometime in the future, it may become possible that the adding of new 'presence' sensors be done by experienced Hubitat users, with little or no knowledge of Groovy... (dreaming)
 
 ### Supported mmWave sensors
+The currently supported mmWave sensors list is available in the [second post](https://community.hubitat.com/t/alpha-tuya-zigbee-mmwave-sensors-moving-the-code-from-the-tuya-4-in-1-driver/137410/2?u=kkossev) in the Hubitat Community forum thread.
 
-### Installation
+### Configuration
+
 
 ### Current States
 
