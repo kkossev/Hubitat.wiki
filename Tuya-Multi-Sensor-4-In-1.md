@@ -9,6 +9,8 @@ _last edited: 2024-05-06_
 
 **However, any improvements and new models will be added to the new [Tuya Zigbee mmWave Sensor](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-mmWave-Sensor) driver only. The old 4-in-1 code is in a process of stripping down to support only the basic 'motion active' / 'motion inactive' events, without any extra features. I must do this to free up code space for adding new Tuya PIR motion sensor models into the 4-in-1 driver. If someone accidentally updates the old 4-in-1 driver, there will be a warning and link to instructions on transitioning to the new mmWave sensors driver.**
 
+![image](https://github.com/kkossev/Hubitat/assets/6189950/30fbb879-26e6-4e82-88cf-92fda5f232e5)
+
 **Please use the community [Hubitat Package Manager](https://community.hubitat.com/t/release-hubitat-package-manager-hpm-hubitatcommunity/94471) (HPM) to install the new driver - search for 'Tuya Zigbee mmWave Sensor'. Once installed using HPM, please update to the latest development branch version manually.**
 
 ----------------------
