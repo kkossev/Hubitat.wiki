@@ -16,22 +16,39 @@ In case of problems, see [this link](https://github.com/kkossev/Hubitat/wiki/Hub
 To easily handle a dozen different Tuya mmWave sensors, all devices are described as static data structures called 'Device Profile.'
 When a detailed documentation [(WIP)](https://github.com/kkossev/Hubitat/wiki/DeviceProfilesV3) is available sometime in the future, it may become possible that the adding of new 'presence' sensors be done by experienced Hubitat users, with little or no knowledge of Groovy... (dreaming)
 
-### Supported mmWave sensors
+This is a rather complex driver, including several [libraries](https://github.com/kkossev/Hubitat/wiki/Libraries) that are shared with many other drivers that I wrote. To avoid the [DLL hell](https://en.wikipedia.org/wiki/DLL_Hell), the driver is distributed as a single Groovy file, with all the libraries included.
+
+* ### Supported mmWave sensors
 The currently supported mmWave sensors list is available in the [second post](https://community.hubitat.com/t/alpha-tuya-zigbee-mmwave-sensors-moving-the-code-from-the-tuya-4-in-1-driver/137410/2?u=kkossev) in the Hubitat Community forum thread.
 
-### Configuration
+* ### Configuration
+  * If the driver was installed prior to pairing the new mmWave device, the configuration will be automatic.
+  * If the driver was manually changed (upgrading from the 4-in-1 driver), the configuration should be automatic as well.
+  * In a case you want to start fresh:
+   1. Select 'LOAD ALL DEFAULTS' from the Configure command drop-down menu.
+   2. Click on the 'Configure' button
+![image](https://github.com/kkossev/Hubitat/assets/6189950/6b49398d-1420-439a-aa96-8246679dda23)
+
+If the device is supported, it will be recognized automatically. This can be verified by checking the 'device profile' (after refreshing the web page!)
+![image](https://github.com/kkossev/Hubitat/assets/6189950/d93463cb-28f3-4d32-8603-c3f4d8f06bef)
+If the device profile is shown as 'UNKNOWN' - the fingerprint of your mmWave sensor is currently not in the driver.
+Please check the Troubleshooting section below for hints on how to proceed.
+
+* ### Current States
+The 'Current States' in the device web page will show different attributes, depending on the particular type of your device.
+
+![image](https://github.com/kkossev/Hubitat/assets/6189950/c53ab911-f2b5-43be-be20-38a6f16c7d39)
 
 
-### Current States
+* ### Commands
 
-### Commands
+* ### State Variables
 
-### State Variables
+* ### Troubleshooting
 
-### Troubleshooting
+* ### Adding new mmWave sensors models/manufacturers
 
-### Adding new mmWave sensors models/manufacturers
-
+_... to be continued ..._
 
 ---------------
 
