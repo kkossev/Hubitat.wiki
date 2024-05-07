@@ -86,6 +86,26 @@ In other words, 'Configure' does nothing with Tuya mmWave sensors.
 
 * ### State Variables
 
+The State Variables are intended for internal driver use. Often, checking these internal variables values help in the troubleshooting process:
+
+**deviceType** : mmWaveSensor - hardcoded for this driver.
+
+**deviceProfile** : TS0601_TUYA_RADAR  - this is the DeviceProfile name, as determined automatically by the driver or as set (forced) manually from the Advanced Settings preference.
+
+**lastTx** : {cmdTime=1715099000199, pingTime=1715099000187} - cmdTime: the time when any command was sent from this driver to the device (in Unix timestamp format); pingTime: the time when the last ping command was sent.
+
+**lastRx** : {checkInTime=1715090444481, illumTime=1715090425435} - checkInTime: the time (in Unix format) when the last Tuya check-in messages was received; illumTime: the time when the illuminance was last reported.
+
+**stats** : {cfgCtr=1, pingsMax=122, rxCtr=4089, pingsMin=76, pingsAvg=91, txCtr=15, pingsOK=3, pingsFail=0, illumCtr=115}  - cfgCtr: how many times the devices was configured, pingsMax: the maximum ping response time in milliseconds; rxCtr: the total number of the received Zigbee messages; pingsMin: the minimum ping response time; pingsAvg: the rolling average ping response time in milliseconds; txCtr: the total number of the sent Zigbee messages; pingsOK: the number of the successful pings; pingsFail: the number of the failed pings (timeouts); illumCtr: the number of the illuminance (lux) reports.
+
+**driverVersion** : 3.1.2 2024/05/06 10:59 AM (TS0601 _TZE204_ztc6ggyl) (C-8 Pro 2.3.9.118) - driver version, compile date and time, Zigbee model and manufacturer, Hubitat hub model, Hubitat platform cersion.
+
+**health** : {checkCtr3=0, offlineCtr=0} - checkCtr3: internal temporary variable; offlineCtr: how many times the device has felt offline.
+
+**motionStarted** : 2024-05-07 16:59:56.886 - the time of the last motion active event.
+
+states : {isRefresh=false, isDigital=false, isPing=false} - variables for internal use.
+
 
 
 * ### Troubleshooting
