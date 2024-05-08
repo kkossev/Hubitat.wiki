@@ -118,13 +118,13 @@ The Preferences section will vary depending on the mmWave DeviceProfile - the di
 
 * **Enable descriptionText logging** - enabled by default.
 
-* **Enable debug logging** - disabled by default. When flipped, the debug logging will be automatically switched off after 24 hours. CAUTION! Some radars are very chatty, enable the debug logs only when really needed or asked by developer!
+* **Enable debug logging** - disabled by default. When flipped, the debug logging will automatically switch off after 24 hours. CAUTION! Some radars are very chatty.. enable the debug logs only when really needed or asked by developer!
 
-* **Lux threshold**
+* **Lux threshold** - sets the minimum illuminance change that will be sent as an event.
 
-* **Illuminance Correction Coefficient**
+* **Illuminance Correction Coefficient** - illuminance correction - the reported value will be multiplied by this coefficient.
 
-* **Ignore distance reports**
+* **Ignore distance reports** - default disabled. The distance reports are sent 
 
 * **Radar sensitivity**, **Detection delay**, **Fading time**, **Minimim detection distance**, **Maximum detection distance** - device specific settings.
 
