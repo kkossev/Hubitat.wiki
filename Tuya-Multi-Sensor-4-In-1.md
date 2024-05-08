@@ -1,4 +1,4 @@
-_last edited: 2024-05-06_
+_last edited: 2024-05-08_
 
 ## Tuya Multi Sensor 4 In 1
 
@@ -12,6 +12,11 @@ _last edited: 2024-05-06_
 ![image](https://github.com/kkossev/Hubitat/assets/6189950/30fbb879-26e6-4e82-88cf-92fda5f232e5)
 
 **Please use the community [Hubitat Package Manager](https://community.hubitat.com/t/release-hubitat-package-manager-hpm-hubitatcommunity/94471) (HPM) to install the new driver - search for 'Tuya Zigbee mmWave Sensor'. Once installed using HPM, please update to the latest development branch version manually.**
+
+**The transition of the settings (the Preferences) from the old '4 in 1' to the new 'Tuya Zigbee mmWave Sensor ' should be done automatically.**
+
+In case of any problems, please post in the [4 in 1](https://community.hubitat.com/t/release-tuya-zigbee-multi-sensor-4-in-1-pir-motion-sensors-w-healthstatus/92441/1) thread.
+
 
 ----------------------
 
