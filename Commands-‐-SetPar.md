@@ -1,6 +1,5 @@
 _last edited 2024-05-20_
 
-## SetPar
 
 It is possible to create an RM5 rule to dynamically set the sensor parameters - for example, to extend the fading time during the night when it is expected to detect a sleeping person. 
 
