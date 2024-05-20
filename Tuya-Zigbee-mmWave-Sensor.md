@@ -1,4 +1,4 @@
-_last edited 2024-05-07_
+_last edited 2024-05-20_
 
 ## Why a new driver?
 As [announced earlier](https://community.hubitat.com/t/release-tuya-zigbee-multi-sensor-4-in-1-pir-motion-sensors-w-healthstatus/92441/1040), the size of the "[Tuya Multi-Sensor 4 In 1](https://community.hubitat.com/t/release-tuya-zigbee-multi-sensor-4-in-1-pir-motion-sensors-w-healthstatus/92441/1)" driver became too large, and it is impossible to add new devices to it. All the support for the mmWave sensors is now moved to this new drver.
@@ -67,23 +67,21 @@ The following commands are available for the HE device web page :
 
 * **'Configure'**: It is normally not necessary to configure anything if the driver successfully recognizes the device automatically.
 The following functions are available : 
-
-* **'Configure the device'** - this function is invoked and is most effective when the device is paired to the HE hub. Some Tuya devices will ignore the 'Tuya Magic' spells if the configuration commands are not sent immediately after the device joins the Zigbee coordinator.
+  * **'Configure the device'** - this function is invoked and is most effective when the device is paired to the HE hub. Some Tuya devices will ignore the 'Tuya Magic' spells if the configuration commands are not sent immediately after the device joins the Zigbee coordinator.
 In other words, 'Configure' does nothing with Tuya mmWave sensors.
+  * **'Reset Statistics'** - resets the State Variables 'stats' data. Note, that you can automate the statistics reset using an RM5 rule - custom command 'Configure' with a string parameter 'resetStats'
+  * **'Delete All Preferences'** - removes all Preferences. Useful when changing between different drivers.
+  * **'Delete All Current States'** - removes all Current States. Useful when changing between different drivers. 
+  * **'Delete All Scheduled Jobs'** - unscheduled all scheduled jobs. Useful when changing between different drivers.
+  * **'Delete All State Variables'** -removes all state variables. Useful when changing between different drivers.
+  * **'Delete All Child Devices'** - removes all child devices (eventually created by another driver).
+  * **'LOAD ALL DEFAULTS'** - performs all of the above.
+* **Ping** - sends a simple Zigbee command to the device and measures the time between sending the command and receiving the answer - the Round-Trip Time (RTT). The time is measured in milliseconds. If the device is offline (or is a sleepy device that does not answer Zigbee commands), then the RTT attribute will show **timeout!**.  The maximum time that the driver waits for an answer is 10 seconds.
+* **'Refresh'** - sends a set of 'read parameters' commands to the device. What parameters will be refreshed is device specific. Note, that if the actual device parameters differ from what is configured in the Preferences section, the preferences will be updated with the actual parameters values!
+* 'Send Command'- sends a command to the device, different for each model. Click on the button without a parameter to see a list of the possible commands in the live logs tab.
+* **'Set Motion'** - 'digitally' sets the motion attribute to active or inactive. Select the action from the dropdown menu first, then click on the button above.
+* 'Set Par' - dynamically sets a parameter (preference). For details see this [Wiki Page](https://github.com/kkossev/Hubitat/wiki/Commands-%E2%80%90-SetPar).
 
-* **'Reset Statistics'** - resets the State Variables 'stats' data. Note, that you can automate the statistics reset using a RM5 rule - custom command 'Configure' with a string parameter 'Reset Statistics'
-
-* **'Delete All Preferences'** - removes all Preferences.
-
-* **'Delete All Current States'** - removes all Current States.
-
-* **'Delete All Scheduled Jobs'** - unscheduled all scheduled jobs.
-
-* **'Delete All State Variables'** -removes all state variables.
-
-* **'Delete All Child Devices'** - removes all child devices (eventually created by another driver)
-
-* **'LOAD ALL DEFAULTS'** - performs all of the above.
 
 
 ## State Variables
