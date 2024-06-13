@@ -144,6 +144,8 @@ The Preferences section will vary depending on the mmWave DeviceProfile - the di
 
 ## Troubleshooting
 
+* healthStatus online/offline : [(link)](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Check-the-device-Online-Offline-Health-Status)
+
 ## Adding new mmWave sensor models/manufacturers
 
 
