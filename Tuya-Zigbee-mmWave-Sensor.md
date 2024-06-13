@@ -14,6 +14,9 @@ Please use the community [Hubitat Package Manager](https://community.hubitat.com
 If you have already installed this driver manually, do a 'MatchUp' in HPM.
 In case of problems, see [this link](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Delete-Duplicated-Drivers).
 
+## Updating the driver
+To update to the latest developments branch version, follow the procedure described [here](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Update-to-the-latest-development-branch-version).
+
 ## Driver structure
 To easily handle a dozen different Tuya mmWave sensors, all devices are described as static data structures called 'Device Profile.'
 When a detailed documentation [(WIP)](https://github.com/kkossev/Hubitat/wiki/DeviceProfilesV3) is available sometime in the future, it may become possible that the adding of new 'presence' sensors be done by experienced Hubitat users, with little or no knowledge of Groovy... (dreaming)
