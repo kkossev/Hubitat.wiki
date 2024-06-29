@@ -9,6 +9,9 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
 ### NEWS : 
 
+* 2024-06-25 : Started working on a new [Zigbee Window Shade](https://github.com/kkossev/Hubitat/wiki/Zigbee-Window-Shade) driver.
+* 2024-06-23 : New [Namron Zigbee Thermostat (Sunricher)](https://github.com/kkossev/Hubitat/wiki/Namron-Zigbee-Thermostat-(Sunricher)) driver.
+* 2024-06-22 : New [Aqara Smart Smoke Detector](https://github.com/kkossev/Hubitat/wiki/Aqara-Smart-Smoke-Detector)
 * 2024-05-06 : The new [Tuya Zigbee mmWave Sensor](https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-mmWave-Sensor) driver is now available for installation via HPM. 
 * 2024-05-06 : The old [Tuya Multi Sensor 4 In 1](https://github.com/kkossev/Hubitat/wiki/Tuya-Multi-Sensor-4-In-1) will remain to support only the PIR motion sensors.
 * 2024-05-03 : The popular [Zemismart ZigBee Wall Switch Multi‐Gang](https://github.com/kkossev/Hubitat/wiki/Zemismart-ZigBee-Wall-Switch-Multi%E2%80%90Gang) is now available for installation via HPM.
