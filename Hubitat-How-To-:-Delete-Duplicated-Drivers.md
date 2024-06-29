@@ -17,4 +17,6 @@ Finally, delete the old driver : ( it has an older 'Last Modified' time stamp) :
 
 ---------------
 
-back to https://github.com/kkossev/Hubitat/wiki 
+back to [How To](https://github.com/kkossev/Hubitat/wiki/How%E2%80%90To#-how-to-delete-duplicated-drivers)
+
+back to [Wiki Home](https://github.com/kkossev/Hubitat/wiki) 
