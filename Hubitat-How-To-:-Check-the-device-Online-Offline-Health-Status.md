@@ -24,4 +24,6 @@ For most of the devices the default activity checking period is once per 4 hours
 
 ---------------
 
-back to https://github.com/kkossev/Hubitat/wiki 
+back to [How To](https://github.com/kkossev/Hubitat/wiki/How%E2%80%90To#-how-to-check-the-device-online-offline-healthstatus)
+
+back to [Wiki Home](https://github.com/kkossev/Hubitat/wiki )
