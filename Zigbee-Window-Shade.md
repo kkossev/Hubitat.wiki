@@ -1,8 +1,8 @@
-# Zigbee Window Shade
 
---------------
+# Work-In-Progress ...
 
-#TODO
+[Community forum link](https://community.hubitat.com/t/moes-tuya-zigbee-smart-sliding-window-pusher/139006/7?u=kkossev)
+
 
 --------------
 
