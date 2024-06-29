@@ -29,4 +29,6 @@ The correct URL of the dev. branch code should be already filled in automaticall
 
 ---------------
 
-back to https://github.com/kkossev/Hubitat/wiki 
+back to [How To](https://github.com/kkossev/Hubitat/wiki/How%E2%80%90To#-how-to-update-to-the-latest-development-branch-version) 
+
+back to [Wiki Home](https://github.com/kkossev/Hubitat/wiki) 
