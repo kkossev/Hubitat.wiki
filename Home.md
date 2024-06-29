@@ -7,7 +7,7 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 
 --------------------
 
-### NEWS : 
+## NEWS : 
 
 * 2024-06-25 : Started working on a new [Zigbee Window Shade](https://github.com/kkossev/Hubitat/wiki/Zigbee-Window-Shade) driver.
 * 2024-06-23 : New [Namron Zigbee Thermostat (Sunricher)](https://github.com/kkossev/Hubitat/wiki/Namron-Zigbee-Thermostat-(Sunricher)) driver.
@@ -97,6 +97,6 @@ There are also some other device drivers initially written by other fellow Hubit
 
 ------------------
 
-### How To's
+## How To's
 
 * [How To Delete Duplicated Drivers](https://github.com/kkossev/Hubitat/wiki/Hubitat-How-To-:-Delete-Duplicated-Drivers)
