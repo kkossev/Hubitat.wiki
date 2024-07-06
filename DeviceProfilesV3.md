@@ -49,6 +49,59 @@ An example DeviceProfile :
             deviceJoinName: 'Tuya Multi Sensor 4 In 1'
     ],
 `
+* 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile **state and is used in the driver code to get the properties of the device group
+
+* description   
+
+* models
+
+* device
+  * type
+  * isIAS
+  * powerSource
+  * isSleepy 
+
+* capabilities 
+
+* preferences
+
+* commands
+
+* fingerprints
+
+* tuyaDPs
+
+* attributes
+
+* refresh
+
+* configuration
+
+* deviceJoinName
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 --------------
