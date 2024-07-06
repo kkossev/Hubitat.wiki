@@ -5,7 +5,9 @@ These libraries are work-in-progress, so at the current stage I do not recommend
 
 In the published drivers, the used libraries code is included explicitly in the single driver code, thus ensuring that if it works on my hub, will work on the other users hubs as well .. :) 
 
-
+There are two typical custom driver compositions:
+* customDriver code that includes commonLib and specific clusters libraries - used for single device drivers. The device-specific Zigbee messages are handled in the custom cluster handlers, which are defined in the custom driver code.
+* customDriver code that includes commonLib + deviceProfileLib and specific clusters libraries - used for multi-profile device drivers. The device-specific Zigbee messages are handled in the deviceProfileLib, as defined in the DeviceProfileV3 static map.
 
 ------------------
 
@@ -88,6 +90,14 @@ Invokes tuyaBlackMagic() or aqaraBlackMagic() commands; calls initializeDevice()
 
 #### installed()
 Invoked when the device is installed with this driver automatically selected. Sends 'unknown' values for healthStatus and powerSource attributes, then schedules calling 'updated' and 'queryPowerSource'.
+
+#### initialize()
+Invoked from 'LoadAllDefaults'. Initializes all common variables and updates Tuya/Aqara versions.
+
+#### safeToInt(), safeToDouble(), safeToBigDecimal()
+
+#### sendZigbeeCommands()
+TODO!
 
 
 
