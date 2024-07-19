@@ -1,8 +1,7 @@
-All my drivers support the **healthStatus **attribute. It may have the following values:
+(Almost) All of my drivers support the **healthStatus **attribute. It may have the following values:
 * **online **- the device is online to the HE hub
 * **offline **- the device is offline (not paired, disconnected) to the HE hub
 * **unknown **- health status is unknown to the driver.
-
 
 ![изображение](https://github.com/kkossev/Hubitat/assets/6189950/60b910ba-be4e-4ba5-8aed-2c1a0fbfda5b)
 
@@ -19,6 +18,8 @@ For most of the devices the default activity checking period is once per 4 hours
 
 ![изображение](https://github.com/kkossev/Hubitat/assets/6189950/160e14f3-deae-441a-94fc-f7237a10973c)
 
+
+See [[Project] Device Health Status [Tuya, Aqara, Ikea, Sonoff, Lidl, ThirdReality and others] ](https://community.hubitat.com/t/project-device-health-status-tuya-aqara-ikea-sonoff-lidl-thirdreality-and-others/111817/44) for more Hubitat community drivers that support the **healthCheck **attribute.
 
 
 
