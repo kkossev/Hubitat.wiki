@@ -12,31 +12,56 @@ The screenshot below shows the Zigbee Device Details of a typical Zigbee device 
 
 The screenshot below shows the Zigbee Device Details of a Tuya Zigbee device :   
 ![image](https://github.com/user-attachments/assets/a97d1238-03cb-4077-acad-7a20e7bdd919)  
-As usual, Tuya has its interpretations of the Zigbee standards and has swapped the usual meaning of the 'model' and 'manufactuer'  
-* 'Model' - Tuya (mis)uses this field to keep something that they call '[Mode Id](https://developer.tuya.com/en/docs/iot-device-dev/tuya-endtocloud-logic?id=Kav5tfxsbsncf#title-7-Mode%20ID)'*, which can be interpreted as a device type.  Some commonly used 'models' are 
-  * TS0001, TS0002, TS0003, TS0004 .... - mains-powered N-gang switches (with neutral)
-  * TS0011, TS0012, TS0013, TS0014 .... - mains-powered N-gang switches (without neutral)
-  * TS0041, TS0042, TS0043, TS0044 .... - battery-powered N-gang scene switches (buttons)
-  * TS004F - 4-gang scene switch (proprietary)
-  * TS011F - plugs/sockets
-  * TS0201 - Temperature and humidity sensors
-  * TS0202 - PIR sensors
-  * TS0203 - Contact sensors
-  * TS0204 - Gas detectors
-  * TS0205 - Smoke detectors
-  * TS0207 - Water detectors
-  * TS0210 - Vibration sensors
-  * TS0222 - Luminance sensors
-  * TS130F - Curtain switch controllers
-  * TS0501B - Dimmable lights
-  * TS0502B - CT white lights
-  * TS0503B - Color lights
-  * TS0504B - CT + RGB lights
-  * TS0505B - white + RGB lights
-  * TS110E - Proprietary versatile dimmer switch
 
-  * TS0601 - (my favorite one) - could be anything! :) 
 
+As usual, Tuya has its interpretations of the Zigbee standards and has swapped the usual meaning of the 'model' and 'manufactuer'
+
+**'Model'** - Tuya (mis)uses this field to keep something that they call '[Mode Id](https://developer.tuya.com/en/docs/iot-device-dev/tuya-endtocloud-logic?id=Kav5tfxsbsncf#title-7-Mode%20ID)'*, which can be interpreted as a device type.  Some commonly used 'models' are : 
+* TS0001, TS0002, TS0003, TS0004 .... - mains-powered N-gang switches (with neutral)
+* TS0011, TS0012, TS0013, TS0014 .... - mains-powered N-gang switches (without neutral)
+* TS0041, TS0042, TS0043, TS0044 .... - battery-powered N-gang scene switches (buttons)
+* TS004F - 4-gang scene switch (proprietary)
+* TS011F - plugs/sockets
+* TS0201 - Temperature and humidity sensors
+* TS0202 - PIR sensors
+* TS0203 - Contact sensors
+* TS0204 - Gas detectors
+* TS0205 - Smoke detectors
+* TS0207 - Water detectors
+* TS0210 - Vibration sensors
+* TS0222 - Luminance sensors
+* TS130F - Curtain switch controllers
+* TS0501B - Dimmable lights
+* TS0502B - CT white lights
+* TS0503B - Color lights
+* TS0504B - CT + RGB lights
+* TS0505B - white + RGB lights
+* TS110E - Proprietary versatile dimmer switch
+* TS0601 - (my favorite one) - could be anything! :) 
+  * [Tuya Zigbee Valve](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Valve)
+  * [Tuya Zigbe Metering Plug](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Metering%20Plug)
+  * [Tuya Scene Switch](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20TS004F)
+  * [Tuya Zigbee Thermostat](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Zigbee%20TRV)
+  * [Tuya Zigbee TRV](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Zigbee%20TRV)
+  * [Tuya Zigbee Smoke Detector](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya_Zigbee_Smoke_Detector)
+  * [Tuya Zigbee mmWave Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20mmWave%20Sensor)
+  * [Tuya Zigbee Motion Multi Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Multi%20Sensor%204%20In%201)
+  * [Tuya Zigbee Contact Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Contact%20Sensor)
+  * [Tuya Zigbee Tank Level Monitor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Tank%20Level%20Monitor)
+  * [Tuya Zigbee Dimmer](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Dimmer)
+  * [Tuya Zigbee Button Dimmer](https://github.com/kkossev/Hubitat/blob/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20TS004F/Tuya%20Zigbee%20Button%20Dimmer.groovy)
+  * [Tuya Zigbee Control Screen Panel](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Control%20Screen%20Panel)
+  * [Tuya Zigbee Light Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Light%20Sensor)
+  * [Tuya Zigbee Chlorine Meter](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Chlorine%20Meter)
+  * [Tuya Zigbee Water Leak Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20NEO%20Coolcam%20Zigbee%20Water%20Leak%20Sensor)
+  * [Tuya Zigbee Valve](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Valve)
+  * [Tuya Zigbee Temperature Humidity Sensors](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Temperature%20Humidity%20Illuminance%20LCD%20Display%20with%20a%20Clock)
+  * [Tuya Zigbee Switches](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Switch)
+  * [Tuya Zigbee Rain Sensor](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Rain%20Sensor)
+  * [Tuya Zigbee Fingerbot](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Fingerbot)
+  * [Tuya Zigbee Siren](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Smart%20Siren%20Zigbee)
+  * [Tuya Zigbee Garage Door Opener](https://github.com/kkossev/Hubitat/tree/fbec17fcb32195c9012c0f5127ad5eca4f773262/Drivers/Tuya%20Zigbee%20Garage%20Door%20Opener)
+  * 
 
 
 
