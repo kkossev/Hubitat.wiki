@@ -15,4 +15,4 @@
 
 * Developers Info
   * [Libraries](https://github.com/kkossev/Hubitat/wiki/Libraries)
-   * [commonLib](https://github.com/kkossev/Hubitat/wiki/libraries-commonLib)
+    * [commonLib](https://github.com/kkossev/Hubitat/wiki/libraries-commonLib)
