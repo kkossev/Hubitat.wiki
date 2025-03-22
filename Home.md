@@ -1,9 +1,11 @@
 # Hubitat Custom Drivers by kkossev
 
 
-Find me on the Hubitat Community: https://community.hubitat.com/u/kkossev/summary
+All my work is provided for free to the awesome Hubitat community. If you find these drivers useful, donations are always appreciated. This will keep me going to bring even more Zigbee smart devices to Hubitat. https://www.paypal.com/paypalme/kkossev
 
-My [Hubitat Elevation](https://hubitat.com/) drivers and apps
+-----------------
+
+Find me on the Hubitat Community: https://community.hubitat.com/u/kkossev/summary
 
 --------------------
 
@@ -82,10 +84,6 @@ My [Hubitat Elevation](https://hubitat.com/) drivers and apps
 * NEW! [Tuya Zigbee Light Sensor](https://raw.githubusercontent.com/kkossev/Hubitat/main/Drivers/Tuya%20Zigbee%20Light%20Sensor/Tuya%20Zigbee%20Light%20Sensor.groovy)
 
 ------------------
-
-All my work is provided for free to the awesome Hubitat community. If you find these drivers useful, donations are always appreciated. This will keep me going to bring even more Zigbee smart devices to Hubitat. https://www.paypal.com/paypalme/kkossev
-
------------------
 
 There are also some other device drivers initially written by other fellow Hubitat community members, that I support by adding new devices and new features:
 
