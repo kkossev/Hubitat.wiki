@@ -18,3 +18,4 @@
   * [DeviceProfilesV3](https://github.com/kkossev/Hubitat/wiki/DeviceProfilesV3)
   * [Libraries](https://github.com/kkossev/Hubitat/wiki/Libraries)
     * [commonLib](https://github.com/kkossev/Hubitat/wiki/libraries-commonLib)
+    * [batteryLib](https://github.com/kkossev/Hubitat/wiki/libraries-batteryLib)
