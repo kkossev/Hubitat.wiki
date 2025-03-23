@@ -1,5 +1,7 @@
 ## commonLib.groovy
 
+importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/commonLib.groovy'
+
 Every custom driver must obligatorily include the commonLib. It defines resources used by all devices, handles the standard ZCL messages, and performs basic Tuya 0xEF00 cluster processing.
 
 Including the 'commonLib.groovy' file in the beginning of your driver will automatically add the following capabilities, attributes, commands and preferences:
