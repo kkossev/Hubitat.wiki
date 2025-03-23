@@ -1,5 +1,7 @@
 ## batteryLib
 
+importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/batteryLib.groovy'
+
 The 'batteryLib.groovy' must be included when the driver handles battery-powered devices.
 Including the library adds the following : 
 
