@@ -53,45 +53,63 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
 
 
 `    'TS0202_4IN1'  : [`
-* #### profile key 
+* ### profile key 
   * 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile** state and is used in the driver code to get fast access to all the device properties of the device group.
 
 `description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',`
-* #### description
+* ### description
   * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list. Also used as a default deviceJ****oinName, if there is no such in the fingerprints!
 
-* #### models
+* ### models
   * [obsolete[ list of the Zigbee models in this device group (currently not used in the code! - for future use / partial matching)
 
 `            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],`
-* #### device
-  * **type** - [obsolete] -not used!
+* ### device
+  * **powerSource** - sets explicitly the powerSource attribute during the initialization
   * **isDepricated**- the fingerprints in this device profile will not be generated (the devices are supported in another, newer driver)
   * **isSpammy** - all messages for the devices in this group are marked as spammy, do not log trace/debug
-  * **isIAS** - not used?
-  * **powerSource** - sets explicitly the powerSource attribute during the initialization
-  * **isSleepy** - not used?
   * **ignoreIAS**- if set to true, all messages from the IAS cluster will be ignored!
   * **tuyaCmd**- overwrites the default tuyaCMD (0x00) with alternative command (often 0x04) for all commands for this device profile group
+  * **isIAS** - not used?
+  * **isSleepy** - not used?
+  * **type** - [obsolete] -not used!
 
-* capabilities 
+* ### capabilities 
+  * **battery** - [obsolete] (reads the power cluster attribute on refresh in Tuya Zigbee Valve and Tuya Contact Sensor drivers only)
+  * **Button** - enables/disables button events for switches (int Tuya Zigbee Switch driver only)
+  * **contactSensor** - not used
+  * **MotionSensor** - not used
+  * **HumanMotionState** - not used
+  * **DistanceMeasurement** - adds a preference '**ignoreDistance**'
+  * **IlluminanceMeasurement** - adds these preferences : 
+    * 'disableIlluminance'
+    * 'illuminanceThreshold'
+    * 'illuminanceCoeff'  (advancedOption)
+  * **powerOnBehaviour** - [obsolete] - (shows the powerOnBehaviour preference in Tuya Zigbee Valve driver only)
+  * **RelativeHumidityMeasurement** - not used
+  * **Switch** - not used
+  * **ThermostatHeatingSetpoint** - not used
+  * **ThermostatOperatingState** - not used
+  * **ThermostatSetpoint** - not used
+  * **ThermostatMode** - not used
+  * **valve** - not used
 
-* preferences
+* ### preferences
 
-* commands
+* ### commands
 
-* fingerprints
+* ### fingerprints
 
-* tuyaDPs
+* ### tuyaDPs
 
-* attributes
+* ### attributes
 
-* refresh
+* ### refresh
 
-* configuration
+* ### configuration
 
-* deviceJoinName
-
+* ### deviceJoinName
+* [obsolete] not used anymore.
 
 
 
