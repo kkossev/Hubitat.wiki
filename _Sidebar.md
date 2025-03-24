@@ -18,7 +18,7 @@
   * [DeviceProfilesV3](https://github.com/kkossev/Hubitat/wiki/DeviceProfilesV3)
   * [Libraries](https://github.com/kkossev/Hubitat/wiki/Libraries)
     * [commonLib](https://github.com/kkossev/Hubitat/wiki/libraries-commonLib)
-    * [deviceProfile](https://github.com/kkossev/Hubitat/wiki/libraries-deviceProfileLib)
+    * [deviceProfileLib](https://github.com/kkossev/Hubitat/wiki/libraries-deviceProfileLib)
     * [batteryLib](https://github.com/kkossev/Hubitat/wiki/libraries-batteryLib)
     * [motionLib](https://github.com/kkossev/Hubitat/wiki/libraries-motionLib)
     * [reportingLib](https://github.com/kkossev/Hubitat/wiki/libraries-reportingLib)
