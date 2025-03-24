@@ -56,12 +56,18 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
 * ### profile key 
   * 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile** state and is used in the driver code to get fast access to all the device properties of the device group.
 
+---
+
 `description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',`
 * ### description
   * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list. Also used as a default deviceJ****oinName, if there is no such in the fingerprints!
 
+---
+
 * ### models
   * [obsolete[ list of the Zigbee models in this device group (currently not used in the code! - for future use / partial matching)
+
+---
 
 `            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],`
 * ### device
@@ -74,6 +80,9 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
   * **isSleepy** - not used?
   * **type** - [obsolete] -not used!
 
+---
+
+`            capabilities  : ['MotionSensor': true, 'TemperatureMeasurement': true, 'RelativeHumidityMeasurement': true, 'IlluminanceMeasurement': true, 'tamper': true, 'Battery': true],`
 * ### capabilities 
   * **battery** - [obsolete] (reads the power cluster attribute on refresh in Tuya Zigbee Valve and Tuya Contact Sensor drivers only)
   * **Button** - enables/disables button events for switches (int Tuya Zigbee Switch driver only)
