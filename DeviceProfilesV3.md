@@ -1,11 +1,10 @@
-_last edited 2024-07-06_
 
-Most of my recent drivers use the 'DeviceProfiles' static data map to group similar devices and define their properties.
+Most of my recent drivers use the 'DeviceProfiles' static data map structure to group similar devices and define their properties.
 **deviceProfilesV3 **is the fixed name of the data map. The previous version of the map was named deviceProfilesV2.
 
-An example DeviceProfile : 
+------
 
---------------
+### Sample  DeviceProfile : 
 
 
 ` @Field static final Map deviceProfilesV3 = [
@@ -49,17 +48,23 @@ An example DeviceProfile :
             deviceJoinName: 'Tuya Multi Sensor 4 In 1'
     ],
 `
-* 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile **state and is used in the driver code to get the properties of the device group
 
-* description   
+-----
 
-* models
+* #### profile key 
+  * 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile** state and is used in the driver code to get fast access to all the device properties of the device group.
 
-* device
-  * type
-  * isIAS
-  * powerSource
-  * isSleepy 
+* #### description
+  * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list.
+
+* #### models
+  * list of the Zigbee models in this device group (currently not used in the code! - for future use / partial matching)
+
+* #### device
+  * **type** - currently not used!
+  * **isIAS**
+  * **powerSource** - forces 
+  * **isSleepy**
 
 * capabilities 
 
