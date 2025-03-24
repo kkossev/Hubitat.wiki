@@ -12,7 +12,7 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
     'TS0202_4IN1'  : [
             description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',
             models        : ['TS0202'],         // model: 'ZB003-X'  vendor: 'Fantem'
-            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],    // check powerSource
+            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],
             capabilities  : ['MotionSensor': true, 'TemperatureMeasurement': true, 'RelativeHumidityMeasurement': true, 'IlluminanceMeasurement': true, 'tamper': true, 'Battery': true],
             preferences   : ['motionReset':true, 'reportingTime4in1':'102', 'ledEnable':'111', 'keepTime':'0x0500:0xF001', 'sensitivity':'0x0500:0x0013'],
             commands      : ['reportingTime4in1':'reportingTime4in1', 'resetStats':'resetStats', 'refresh':'refresh', 'initialize':'initialize', 'updateAllPreferences': 'updateAllPreferences', 'resetPreferencesToDefaults':'resetPreferencesToDefaults', 'validateAndFixPreferences':'validateAndFixPreferences', 'printFingerprints':'printFingerprints', 'printPreferences':'printPreferences'],
@@ -51,20 +51,28 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
 
 -----
 
+
+`    'TS0202_4IN1'  : [`
 * #### profile key 
   * 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile** state and is used in the driver code to get fast access to all the device properties of the device group.
 
+`description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',`
 * #### description
-  * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list.
+  * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list. Also used as a default deviceJ****oinName, if there is no such in the fingerprints!
 
 * #### models
-  * list of the Zigbee models in this device group (currently not used in the code! - for future use / partial matching)
+  * [obsolete[ list of the Zigbee models in this device group (currently not used in the code! - for future use / partial matching)
 
+`            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],`
 * #### device
-  * **type** - currently not used!
-  * **isIAS**
-  * **powerSource** - forces 
-  * **isSleepy**
+  * **type** - [obsolete] -not used!
+  * **isDepricated**- the fingerprints in this device profile will not be generated (the devices are supported in another, newer driver)
+  * **isSpammy** - all messages for the devices in this group are marked as spammy, do not log trace/debug
+  * **isIAS** - not used?
+  * **powerSource** - sets explicitly the powerSource attribute during the initialization
+  * **isSleepy** - not used?
+  * **ignoreIAS**- if set to true, all messages from the IAS cluster will be ignored!
+  * **tuyaCmd**- overwrites the default tuyaCMD (0x00) with alternative command (often 0x04) for all commands for this device profile group
 
 * capabilities 
 
