@@ -52,15 +52,17 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
 -----
 
 
-`    'TS0202_4IN1'  : [`
 * ### profile key 
   * 'TS0202_4IN1' - the device profile key. It is stored in the Curren Variables **deviceProfile** state and is used in the driver code to get fast access to all the device properties of the device group.
 
+Example: `    'TS0202_4IN1'  : [`
+
 ---
 
-`description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',`
 * ### description
   * text format description of the device profile entry, for example, 'Tuya 4in1 (motion/temp/humi/lux) sensor'. Used in the Preferences tab, 'Device Profile' dropdown list. Also used as a default deviceJ****oinName, if there is no such in the fingerprints!
+
+Example: `description   : 'Tuya 4in1 (motion/temp/humi/lux) sensor',`
 
 ---
 
@@ -69,20 +71,20 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
 
 ---
 
-`            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],`
 * ### device
   * **powerSource** - sets explicitly the powerSource attribute during the initialization
   * **isDepricated**- the fingerprints in this device profile will not be generated (the devices are supported in another, newer driver)
   * **isSpammy** - all messages for the devices in this group are marked as spammy, do not log trace/debug
   * **ignoreIAS**- if set to true, all messages from the IAS cluster will be ignored!
   * **tuyaCmd**- overwrites the default tuyaCMD (0x00) with alternative command (often 0x04) for all commands for this device profile group
-  * **isIAS** - not used?
+  * **isIAS** - used in the '4 In 1' driver!
   * **isSleepy** - not used?
   * **type** - [obsolete] -not used!
 
+Example: `            device        : [type: 'PIR', isIAS:true, powerSource: 'dc', isSleepy:false],`
+
 ---
 
-`            capabilities  : ['MotionSensor': true, 'TemperatureMeasurement': true, 'RelativeHumidityMeasurement': true, 'IlluminanceMeasurement': true, 'tamper': true, 'Battery': true],`
 * ### capabilities 
   * **battery** - [obsolete] (reads the power cluster attribute on refresh in Tuya Zigbee Valve and Tuya Contact Sensor drivers only)
   * **Button** - enables/disables button events for switches (int Tuya Zigbee Switch driver only)
@@ -103,22 +105,68 @@ Most of my recent drivers use the 'DeviceProfiles' static data map structure to 
   * **ThermostatMode** - not used
   * **valve** - not used
 
+Example: `            capabilities  : ['MotionSensor': true, 'TemperatureMeasurement': true, 'RelativeHumidityMeasurement': true, 'IlluminanceMeasurement': true, 'tamper': true, 'Battery': true],`
+
+-----
+
 * ### preferences
+
+  * **motionReset **- enables the 'Reset Motion to Inactive' software timer preference
+  * **invertMotion **- enables the 'Invert Motion Active/Not Active' preference
+  * **refreshOnSave **- used in the 4 In 1 driver
+
+
+Example : `            preferences   : ['motionReset':true, 'reportingTime4in1':'102', 'ledEnable':'111', 'keepTime':'0x0500:0xF001', 'sensitivity':'0x0500:0x0013'],`
+
+----
 
 * ### commands
 
+Example : `            commands      : ['reportingTime4in1':'reportingTime4in1', 'resetStats':'resetStats', 'refresh':'refresh', 'initialize':'initialize', 'updateAllPreferences': 'updateAllPreferences', 'resetPreferencesToDefaults':'resetPreferencesToDefaults', 'validateAndFixPreferences':'validateAndFixPreferences', 'printFingerprints':'printFingerprints', 'printPreferences':'printPreferences'],`
+
+---
+
 * ### fingerprints
+
+Example: `            fingerprints  : [
+                [profileId:'0104', endpointId:'01', inClusters:'0000,0001,0500,EF00', outClusters:'0019,000A', model:'TS0202',  manufacturer:'_TZ3210_zmy9hjay', deviceJoinName: 'Tuya TS0202 Multi Sensor 4 In 1'],        // pairing: double click!`
+
+---
 
 * ### tuyaDPs
 
+Example: `            tuyaDPs:        [
+                [dp:1,   name:'motion',                                 type:'enum',    rw: 'ro', min:0,     max:1 ,   defVal:'0',  scale:1,  map:[0:'inactive', 1:'active'] ,   unit:'',  description:'<i>Motion</i>'],
+`
+
+---
+
 * ### attributes
+
+Example: `            attributes:       [
+                [at:'0x0500:0x0013',  name:'sensitivity', type:'enum',    rw: 'rw', min:0,     max:2,    defVal:'2',  unit:'',           map:[0:'low', 1:'medium', 2:'high'], title:'<b>Sensitivity</b>',   description:'<i>PIR sensor sensitivity (update at the time motion is activated)</i>'],
+`
+
+---
 
 * ### refresh
 
+Example: `            refresh:        ['refreshAllIas','sensitivity', 'keepTime', 'refreshFantem'],
+`
+
+---
+
 * ### configuration
 
+Example: `            configuration : ['battery': false],
+`
+
+---
+
 * ### deviceJoinName
-* [obsolete] not used anymore.
+* [obsolete] - not used anymore. The '**description**' text is used as a device join name, if not defined in the particular fingerprint.
+
+---------
 
 
 
