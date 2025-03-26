@@ -111,17 +111,23 @@ Example: `            capabilities  : ['MotionSensor': true, 'TemperatureMeasure
 
 * ### preferences
 
-  * **motionReset **- enables the 'Reset Motion to Inactive' software timer preference
-  * **invertMotion **- enables the 'Invert Motion Active/Not Active' preference
-  * **refreshOnSave **- used in the 4 In 1 driver
+This is a list of maps of two different types : 
+boolean keywords (motionReset:true, invertMotion:truue, etc... ):
+  * **motionReset**- enables the 'Reset Motion to Inactive' software timer preference
+  * **invertMotion**- enables the 'Invert Motion Active/Not Active' preference
+  * **refreshOnSave**- used in the 4 In 1 driver
 
+TuyaDPs / Attributes :
+  * the driver will automatically create a preference (settings.name) using the matched dp/at name. The settings type, title, description, min/max value, default value will be taken from the TuyaDPs / Attributes map.
 
-Example : `            preferences   : ['motionReset':true, 'reportingTime4in1':'102', 'ledEnable':'111', 'keepTime':'0x0500:0xF001', 'sensitivity':'0x0500:0x0013'],`
+Example : `            preferences   : ['motionReset':true, 'reportingTime4in1':'102', 'ledEnable':'111', 'keepTime':'0x0500:0xF001', 'sensitivity':'0x0500:0x0013'],` <br>
+TODO: more explanations needed!
 
 ----
 
 * ### commands
 
+A list of maps containing commands which can be executed from the '**sendCommand**'.
 Example : `            commands      : ['reportingTime4in1':'reportingTime4in1', 'resetStats':'resetStats', 'refresh':'refresh', 'initialize':'initialize', 'updateAllPreferences': 'updateAllPreferences', 'resetPreferencesToDefaults':'resetPreferencesToDefaults', 'validateAndFixPreferences':'validateAndFixPreferences', 'printFingerprints':'printFingerprints', 'printPreferences':'printPreferences'],`
 
 ---
